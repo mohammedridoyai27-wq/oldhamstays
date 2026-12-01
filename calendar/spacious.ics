@@ -1,14 +1,12 @@
 BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Oldham Stays//Direct Bookings//EN
+PRODID:-//Oldham Stays//Direct Bookings 1.0//EN
 CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:Oldham Stays direct - Spacious 3 Bedroom House
+VERSION:2.0
 BEGIN:VEVENT
-UID:setup-spacious@oldhamstays
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
-SUMMARY:Calendar created (past date, ignore)
+SUMMARY:Not available
+UID:setup-spacious@oldhamstays
 END:VEVENT
 END:VCALENDAR
